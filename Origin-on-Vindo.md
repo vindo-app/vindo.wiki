@@ -1,0 +1,1 @@
+First, download the Origin client from <https://www.origin.com/en-us/download>.
