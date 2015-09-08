@@ -1,1 +1,1 @@
-Welcome to the vindo wiki!
+Welcome to the Vindo wiki!
