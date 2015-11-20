@@ -19,6 +19,7 @@ This can get slightly complicated. You'll have to look through the filesystem fo
 ![and arrows!](http://i.imgur.com/v40e2bZ.png)
 
 Click this:
+
 ![i got tired of that](http://i.imgur.com/FzhXUyg.png)
 
 Double-click Program Files, and find what you want to run. Double-click it.
